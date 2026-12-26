@@ -69,64 +69,64 @@ The global **HR Outsourcing (HRO)** market is estimated at **$29B–$31.5B in 20
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community HR & OCA Payroll (`odoo/odoo` & `OCA/payroll`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR & OCA Payroll (`odoo/odoo` & `OCA/payroll`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 / AGPL-3.0 modular open-source ERP and HCM platform supporting multi-company isolation, employee contracts, batch payroll runs, time off, expenses, and client billing.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   AGPL-3.0 open-source document signing and form builder enabling HRO teams to distribute client onboarding agreements, handbooks, and tax forms for legally binding e-signatures.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Elastic-licensed open-source client billing and recurring invoicing platform used by HRO/PEO agencies to automate per-employee-per-month (PEPM) retainers and payroll pass-through billing.
 
-- **[Frappe HR (`frappe/hrms`) & ERPNext (`frappe/erpnext`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`) & ERPNext (`frappe/erpnext`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source multi-company HR, payroll, and ERP suite enabling HRO/PEO bureaus to manage multiple client entities, salary structures, statutory tax slabs, attendance, leave, and accounting in one platform.
 
-- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   GPL-3.0 multi-tenant Learning Management System (LMS) delivering mandatory anti-harassment, workplace safety, and compliance training to client workforces.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   GPL-2.0 multi-entity Enterprise Service Management (ESM) and asset platform enabling HRO providers to isolate client organizations, ticket queues, SLAs, and employee equipment catalogs.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   AGPL-3.0 modern open-source helpdesk and HR Service Delivery (HRSD) ticketing system featuring multi-organization isolation, SLA timers, SSO, and strict role-based access control.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   MIT-licensed multi-tenant time-tracking and timesheet platform suited for HRO bureaus managing billable client hours, contractor timesheets, and project-based payroll exports.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   AGPL-3.0 multi-domain open-source GRC platform enabling HRO providers to track SOC 2, ISO 27001, GDPR, and client compliance audits across multiple business units.
 
-- **[FreeScout (`freescout-helpdesk/freescout`)](https://github.com/freescout-helpdesk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
+- **[FreeScout (`freescout-helpdesk/freescout`)](https://github.com/freescout-helpdesk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
   AGPL-3.0 lightweight self-hosted shared inbox and HR helpdesk portal ideal for multi-client employee support queues and SLA tracking.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   AGPL-3.0 clean, modern employee support portal tightly coupled with Frappe HR employee, leave, and payroll records.
 
-- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   LGPL-2.1 self-hosted multi-company Django HRMS and Flutter mobile app covering recruitment/ATS, onboarding, attendance, leave accruals, performance OKRs, asset tracking, and automated payslips.
 
-- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
+- **[GlobaLeaks (`globaleaks/globaleaks-whistleblowing-software`)](https://github.com/globaleaks/globaleaks-whistleblowing-software)** [![GitHub_Stars](https://img.shields.io/github/stars/globaleaks/globaleaks-whistleblowing-software?style=social&color=white)](https://github.com/globaleaks/globaleaks-whistleblowing-software/stargazers)  
   AGPL-3.0 anonymous workplace ethics and whistleblower reporting portal compliant with EU Whistleblower Directive standards.
 
-- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   GPL-3.0 established enterprise HRIS platform offering Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, audit trails, and mobile access.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed open-source guided-interview and document assembly system automating multi-client co-employment agreements, localized employee handbooks, offer letters, and compliance packets.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Open-source PHP/React HR management platform built with native multi-company/multi-client architecture supporting employee records, attendance, leave approvals, expense claims, and payroll reports.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   AGPL-3.0 rules-as-code legislative calculation engine enabling HRO/PEO platforms to model national income tax, payroll withholding, and statutory benefit entitlements as testable Python packages.
 
-- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   MIT-licensed multi-tenant, API-first framework engineered specifically for regulation-driven payroll service bureaus with stackable country/client statutory tax rule layers and MCP AI integration.
 
-- **[Coati Payroll (`bmosoluciones/coati-payroll`)](https://github.com/bmosoluciones/coati-payroll)** [![GitHub stars](https://img.shields.io/github/stars/bmosoluciones/coati-payroll?style=social&color=white)](https://github.com/bmosoluciones/coati-payroll/stargazers)  
+- **[Coati Payroll (`bmosoluciones/coati-payroll`)](https://github.com/bmosoluciones/coati-payroll)** [![GitHub_Stars](https://img.shields.io/github/stars/bmosoluciones/coati-payroll?style=social&color=white)](https://github.com/bmosoluciones/coati-payroll/stargazers)  
   Jurisdiction-agnostic open-source Python payroll calculation engine allowing payroll service providers to configure client- and country-specific earnings, deductions, and tax formulas without code changes.
 
-- **[Frappe Global Payroll & Statutory Engine (`shyampandey1104/frappe-global-payroll-statutory-engine`)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine)** [![GitHub stars](https://img.shields.io/github/stars/shyampandey1104/frappe-global-payroll-statutory-engine?style=social&color=white)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine/stargazers)  
+- **[Frappe Global Payroll & Statutory Engine (`shyampandey1104/frappe-global-payroll-statutory-engine`)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/shyampandey1104/frappe-global-payroll-statutory-engine?style=social&color=white)](https://github.com/shyampandey1104/frappe-global-payroll-statutory-engine/stargazers)  
   Open-source multi-country statutory payroll computation and bank disbursement module for Frappe HR implementing Indian statutory compliance (EPF, ESIC, PT, LWF, TDS) and UAE WPS/SIF files.
 
 - **[openIMIS (`openimis`)](https://github.com/openimis)**  
